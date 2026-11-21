@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(./Rock-history-banner.jpe);
+    background-size: cover;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    width: 80%;
+    height: 60px;
+    background-color: black;
+    border-radius: 0 0 20px 20px;
+    animation: slideIn 1.5s linear;
+}
+
+@keyframes slideIn{
+    0%{
+        transform: translateY(-300px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}

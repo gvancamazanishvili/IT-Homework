@@ -1,0 +1,186 @@
+@font-face {
+    font-family: 'texts';
+    src: url(./fonts/Outfit-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'texts';
+}
+body{
+    overflow-X: hidden;
+}
+header{
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.sectionOne{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu{
+    width: 40px;
+}
+.paw{
+    margin: 10px;
+    width: 30px;
+}
+
+.sectionTwo{
+    display: flex;
+    gap: 20px;
+}
+
+.shopping-bag, .search{
+    width: 30px;
+}
+
+/* bannner */
+
+.banner{
+    background-image: url("./images/banner-food.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 450px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    position: relative;
+}
+.banner h3, h1, button{
+    margin-left: 80px;
+}
+.banner h3{
+    font-size: 16px;
+    margin-bottom: 50px;
+}
+.banner h1{
+    font-weight: 800;
+    font-size: 60px;
+    letter-spacing: 3px;
+}
+.banner button{
+    width: 150px;
+    height: 50px;
+    background-color: white;
+    border: none;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.arrowContainer{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-250%);
+    left: 0;
+    padding: 0 20px;
+}
+
+
+.arrows{
+    width: 50px;
+}
+
+.selections{
+    padding: 30px;
+}
+.selection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    min-height: 90px;
+    font-weight: 800;
+}
+
+.smallCards img{
+    width: 40px;
+}
+
+
+.girdLayout{
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    padding: 10px;
+}
+.Divs{
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.Divs h3 {
+    font-size: 16px;
+    margin: 0 0 8px 0;
+}
+
+.Divs h1 {
+    font-size: 28px;
+    margin: 0 0 15px 0;
+}
+
+.div1{
+    background-image: url("./images/cat-banner.avif");
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    min-height: 300px;
+}
+
+.div2{
+    background-image: url("./images/dog-banner.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    grid-row: span 2;
+    color: white;
+}
+
+.div3{
+    background-image: url("./images/suply-banner.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+}
+
+.shopNowbtn{
+    width: 200px;
+    height: 40px;
+    margin: 0 0 8px 0;
+    border: none;
+    background-color: #f1d562;
+    color: white;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.whiteBgBtn{
+    background-color: white;
+    color: #f1d562;
+}

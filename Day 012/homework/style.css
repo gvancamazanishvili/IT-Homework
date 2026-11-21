@@ -1,0 +1,54 @@
+.btns{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(71, 71, 113);
+    border: 1px solid rgb(46, 46, 70);
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    transition: background-color 0.5s ease-in-out, width 0.5s ease-in-out;
+}
+.btns:hover{
+    background-color: rgb(61, 51, 71);
+}
+
+.btns:active{
+    width: 80px;
+}
+
+#ps p:nth-child(1){
+    color: rgb(132, 26, 26);
+}
+
+#ps p:nth-child(5){
+    color: rgb(25, 90, 45);
+}
+
+#ps p:nth-child(odd){
+    background-color: rgba(142, 151, 151, 0.589);
+}
+
+
+#ps p::before{
+    content: "★";
+}
+#ps p span {
+    font-size: 24px;
+    color: rgb(28, 28, 115);
+    font-weight: bold;
+}
+
+input{
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid rgb(71, 71, 113);
+}
+
+input::placeholder{
+    padding: 10px;
+    color: rgb(46, 46, 70);
+    font-weight: 800;
+
+}
