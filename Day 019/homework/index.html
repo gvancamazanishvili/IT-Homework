@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" type="text/tailwindcss">
+</head>
+<body>
+    <h1 class="text-[50px] text-[#c3402e] font-extrabold ml-5">Stand With James</h1>
+    <div class="grid grid-cols-2 h-auto gap-4 m-5">
+        <div class="bg-[#1e2570] flex-col items-center  text-white p-5">
+            <h1 class="mb-[20px] text-[30px] font-extrabold ">Get Involved</h1>
+            <form>
+                <div class="flex flex-col">
+                    <label for="firstname">Firstname*</label>
+                    <input type="text" id="firstname" class="outline-0 border-b border-[#ffffff8c]  h-10">
+                </div>
+                <div class="flex flex-col">
+                    <label for="Lastname" >Lastname*</label>
+                    <input type="text" id="Lastname" class="outline-0 border-b border-[#ffffff8c]  h-10">
+                </div>
+                <div class="flex flex-col">
+                    <label for="Email">Email*</label>
+                    <input type="text" id="Email" class="outline-0 border-b border-[#ffffff8c] h-10">
+                </div>
+                <div class="flex flex-col">
+                    <label for="Phone">Phone</label>
+                    <input type="text" id="Phone"class="outline-0 border-b border-[#ffffff8c] h-10">
+                </div>
+                <button type="submit" class="mt-10 bg-white text-[#1e2570] p-5 w-[150px] h-[20px]flex font-extrabold">Submit</button>
+            </form>
+        </div>
+        <div class="bg-[url('./speech.avif')] bg-cover bg-center bg-no-repeat min-h-64 text-white font-extrabold
+        flex justify-end items-baseline
+        flex-col p-20
+        ">
+            <h1 class=" text-[50px]"><span class="italic font-light">Support</span> the campain</h1>
+            <button class="bg-white h-[50px]
+            text-[#7f0909] w-[150px] 
+            ">DONATE NOW</button>
+        </div>
+    </div>
+</body>
+</html>

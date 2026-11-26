@@ -1,0 +1,132 @@
+@font-face {
+    font-family: 'texts';
+    src: url(./RobotoMono-Regular.ttf);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'texts';
+}
+
+
+body{
+    background-color: #f3f3f2;
+}
+
+
+.navBar{
+    background-color: #181818;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 10px 0 0 10px;
+    min-height: 60px;
+}
+.logo{
+    font-size: 20px;
+    font-weight: 800;
+    justify-self: start;
+}
+.navLinks{
+    list-style: none;
+    display: grid;
+    grid-auto-flow:column;
+    gap: 10px;
+}
+
+.links{
+    list-style: none;
+}
+
+.links a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+.links a:hover{
+    text-decoration: 1px underline #fff;
+}
+
+
+.book{
+    justify-self: end;
+    font-size: 15px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.header-text{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header-text h1{
+    font-weight: 800;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.header-text p{
+    width: 400px;
+    margin: 10px 0 30px 0;
+}
+
+/* form */
+
+.contact-form{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.full-width{
+    grid-column: 1 / -1;
+}
+
+
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input{
+    background-color: transparent;
+    border: none;
+    height: 20px ;
+    padding: 10px;
+    color: #494949;
+    border-bottom: 1px solid #a3a3a3;
+}
+#message{
+    background-color: transparent;
+    border: none;
+    height: 100px ;
+    padding: 10px;
+    color: #494949;
+    outline: none;
+    overflow: hidden;
+    resize: none;
+    border-bottom: 1px solid #a3a3a3;
+}
+
+.submit-btn{
+    background-color: #8f3926;
+    color: white;
+    height: 40px;
+    border: none;
+    margin-bottom: 20px;
+}
+
